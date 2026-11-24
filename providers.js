@@ -224,13 +224,28 @@ const _providers = [
     id: 'elevenlabs',
     name: 'ElevenLabs',
     keyPlaceholder: '',
-    keyHint: '10,000 free characters/month TTS — elevenlabs.io',
+    keyHint: '10,000 free characters/month TTS — elevenlabs.io. Also gives the voice widget ElevenLabs voices.',
     getKeyUrl: 'https://elevenlabs.io/app/settings/api-keys',
     models: [
       { id: 'eleven_flash_v2_5',      name: 'Flash v2.5',          description: 'Fast TTS included in free tier',                  isDefault: true,  active: true, outputs: ['audio'] },
       { id: 'eleven_multilingual_v2', name: 'Multilingual v2',     description: 'High-quality TTS in 29+ languages',              isDefault: false, active: true, outputs: ['audio'] },
       { id: 'eleven_turbo_v2_5',      name: 'Turbo v2.5',          description: 'Low-latency TTS for real-time applications',     isDefault: false, active: true, outputs: ['audio'] },
       { id: 'scribe_v1',              name: 'Scribe v1 (STT)',      description: 'Accurate speech-to-text with speaker diarization', isDefault: false, active: true },
+    ],
+  },
+  {
+    id: 'google-tts',
+    name: 'Google Cloud Text-to-Speech',
+    keyPlaceholder: 'AIza...',
+    keyHint: 'Chirp 3 HD voices for the voice widget. A free monthly allowance, then per character. A Gemini key from AI Studio can\'t use it.',
+    keySteps: [
+      'In the Google Cloud console, pick or create a project and turn on the Cloud Text-to-Speech API.',
+      'APIs & Services, Credentials, Create credentials, API key.',
+      'Restrict the key to the Cloud Text-to-Speech API.',
+    ],
+    getKeyUrl: 'https://console.cloud.google.com/apis/credentials',
+    models: [
+      { id: 'chirp3-hd', name: 'Chirp 3 HD', description: 'Natural voices for speaking replies aloud', isDefault: true, active: true, outputs: ['audio'] },
     ],
   },
   {
