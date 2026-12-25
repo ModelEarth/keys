@@ -64,8 +64,8 @@ const _providers = [
     keyPlaceholder: 'ghp_... or github_pat_...',
     keyHint: 'RealityStream Run Models pushes its output to modelearth/reports with this token (GITHUB_REPORTS_TOKEN). Get Key opens GitHub\'s fine-grained token form.',
     keySteps: [
-      'Resource owner: modelearth (the organization, not your own account).',
-      'Repository access: Only select repositories, then choose reports.',
+      'Resource owner: modelearth (the organization, not your own account). To send reports to your own fork for review instead, choose your account.',
+      'Repository access: Only select repositories, then choose reports (or your fork of it).',
       'Permissions, Repository permissions, "Contents" and choose "Access: Read and Write". Metadata: Read is added automatically.',
       'Expiration: set one. Run Models warns in red when the token stops working, so you can replace it here.',
     ],
