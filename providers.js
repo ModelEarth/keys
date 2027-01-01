@@ -249,6 +249,20 @@ const _providers = [
     ],
   },
   {
+    id: 'google-photos',
+    name: 'Google Photos',
+    keyPlaceholder: '1234567890-abc.apps.googleusercontent.com',
+    keyHint: 'OAuth client ID (GOOGLE_PHOTOS_CLIENT_ID) for choosing photos from Google Photos, which doesn\'t accept API keys. Not the client secret.',
+    keySteps: [
+      'In the Google Cloud console, pick or create a project and turn on the Google Photos Picker API.',
+      'Set up the OAuth consent screen: Internal for everyone in one Google Workspace, else External with each person as a test user.',
+      'APIs & Services, Credentials, Create credentials, OAuth client ID, Web application, with this site\'s address as an authorized JavaScript origin.',
+    ],
+    getKeyUrl: 'https://console.cloud.google.com/apis/credentials',
+    tokenOnly: true,
+    models: [],
+  },
+  {
     id: 'discord',
     name: 'Discord Bot',
     keyPlaceholder: '',

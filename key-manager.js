@@ -403,6 +403,7 @@
     NEXT_PUBLIC_SUPABASE_URL:      'supabase',
     BLOB_READ_WRITE_TOKEN:         'veil-blob',
     FAL_KEY:                       'fal',
+    GOOGLE_PHOTOS_CLIENT_ID:       'google-photos',
   };
 
   var PROVIDER_TO_ENV = {
@@ -424,6 +425,7 @@
     supabase:   'NEXT_PUBLIC_SUPABASE_URL',
     'veil-blob': 'BLOB_READ_WRITE_TOKEN',
     fal:        'FAL_KEY',
+    'google-photos': 'GOOGLE_PHOTOS_CLIENT_ID',
   };
 
   var COPY_PREF_KEY = 'settings_copymykeys';
